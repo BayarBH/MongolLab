@@ -1,0 +1,146 @@
+{
+  "version": "0.1",
+  "sizes": {
+    "dev": {
+      "words": 30000,
+      "documents": 78,
+      "sources": {
+        "BH006": 5645,
+        "T001": 24355
+      },
+      "tokens": 70199,
+      "sha256": "ac5443fd608fdde2ee9f87d6320a151865d301ed4b35cf7c44d2ea29d5c629f8"
+    },
+    "test": {
+      "words": 30000,
+      "documents": 78,
+      "sources": {
+        "BH006": 5212,
+        "T001": 24788
+      },
+      "tokens": 69120,
+      "sha256": "d46936ef5690a9020b3282f2ad999d37c929c8e2820fdea03c73d05592ad5d25"
+    },
+    "1M": {
+      "words": 1000000,
+      "documents": 3008,
+      "sources": {
+        "T001": 924120,
+        "KC006": 800,
+        "BH006": 75080
+      },
+      "tokens": 2061872,
+      "sha256": "0c650296d1989746369b959086b14df9c45b949118fa8252f58e179ea6c3e34b"
+    },
+    "5M": {
+      "words": 5000000,
+      "documents": 11956,
+      "sources": {
+        "T001": 4886204,
+        "KC006": 1600,
+        "BH006": 112196
+      },
+      "tokens": 9787186,
+      "sha256": "84d2866416d8f7a852c1651557fc8074f3f212805eee2068d32f5ad2cb2ef672"
+    },
+    "10M": {
+      "words": 10000000,
+      "documents": 22717,
+      "sources": {
+        "T001": 9855271,
+        "KC006": 1945,
+        "BH006": 142784
+      },
+      "tokens": 19405478,
+      "sha256": "9225fdfea6c930811d16103e34af446068d7ed76e4a1f0ddf3828129bb992a15"
+    }
+  },
+  "libraries": {
+    "trad": {
+      "total": 432652,
+      "candidates": 409091,
+      "words": 1203953,
+      "evaluation": 23561,
+      "long_words": 695766
+    },
+    "bxr": {
+      "total": 998153,
+      "review_only": 449276,
+      "candidates": 535657,
+      "words": 5095420,
+      "long_words": 4675797,
+      "evaluation": 13220
+    },
+    "xal": {
+      "total": 871466,
+      "candidates": 655651,
+      "words": 7197181,
+      "long_words": 6863162,
+      "review_only": 213735,
+      "evaluation": 2080
+    },
+    "oir": {
+      "total": 11427,
+      "review_only": 10969,
+      "candidates": 458,
+      "words": 467
+    },
+    "dta": {
+      "total": 6239,
+      "evaluation": 95,
+      "review_only": 5737,
+      "candidates": 407,
+      "words": 410
+    }
+  },
+  "sources": 139,
+  "filters": {
+    "BH006": {
+      "examined": 1190,
+      "markup_private": 234,
+      "kept": 649,
+      "words": 153641,
+      "length": 194,
+      "script": 59,
+      "short": 5,
+      "near_duplicate": 49
+    },
+    "KC006": {
+      "examined": 2641,
+      "kept": 1945,
+      "words": 1945,
+      "marker": 662,
+      "script": 34
+    },
+    "T001": {
+      "examined": 39254,
+      "kept": 23856,
+      "words": 11640593,
+      "markup_private": 14912,
+      "near_duplicate": 136,
+      "exact_or_holdout": 322,
+      "repeat": 18,
+      "script": 9,
+      "repetitive": 1
+    }
+  },
+  "tokenizer": "05f7876a99b6dbf260e95684e911b08cc84be795d25c831afbad5d35209acc9a",
+  "training_rows": "859563b01d020f6e765e61f16820bd19f3e113ed0532a115638472826a6b037e",
+  "token_stats": {
+    "BH006": [
+      153641,
+      613704,
+      649
+    ],
+    "T001": [
+      9904414,
+      18874340,
+      20279
+    ],
+    "KC006": [
+      1945,
+      11007,
+      1945
+    ]
+  }
+}
