@@ -1,0 +1,12 @@
+{
+  "config.json": "208545bc763001f9a53b09fd3b961aa1bef2877be5a4823fe006c287e85922a6",
+  "corpus.json": "1533eda491962aea32d3534f3219ec78c7030ed10d34a30d59d0d25f9954f3a1",
+  "evaluation.json": "5376f27487012e5e0b2628d6e325c1d939e9e48016cdfb8007aaa65715061fe2",
+  "generation_config.json": "021eab28f90e5fdcbf28961b91a3aa11beddfbd4971d04da7b6d5a1de2e8bdd3",
+  "model.safetensors": "120e79a70b9b340ded2168a9ea24bc35d46fa679e35b7b0b8bc75fbee2a877af",
+  "README.md": "b3bf8c10d13a9b5dc7d738d9e443453591f63d9f8552cf566b3cf13cad00b11e",
+  "special_tokens_map.json": "57399349112652512ad1ba361b52995b1b24705724741d7228c4669a3a4fb3f5",
+  "tokenizer.json": "05f7876a99b6dbf260e95684e911b08cc84be795d25c831afbad5d35209acc9a",
+  "tokenizer_config.json": "f0668db9478388de362a3aebc31678f6c91e28f3f7015f9b230f45f2402b87c0",
+  "training_curve.json": "530c59cff2b734c8fe6f480cc196e32855a3dcfc7c08d4aa53e845053044e137"
+}

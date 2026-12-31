@@ -1,0 +1,22 @@
+{
+  "name": "MongolBabyLM-15M-v0.3.zip",
+  "sha256": "c0971073e7669995bb5949749396b9204a8878dad0753107b883f720f4207926",
+  "bytes": 55986577,
+  "parts": [
+    {
+      "name": "model03-6fcb83a3aaf9.bin",
+      "sha256": "6fcb83a3aaf9a64a9a843a34279e3425af3e5ac9365c3c91692608706179e226",
+      "bytes": 20000000
+    },
+    {
+      "name": "model03-7474faa57190.bin",
+      "sha256": "7474faa5719053644697bb0c1bf3bbe5819086f409ee12196b5ef592d9144717",
+      "bytes": 20000000
+    },
+    {
+      "name": "model03-2a0bf47fa0c5.bin",
+      "sha256": "2a0bf47fa0c56635b2fda2d3fc88f057b18d50e17bdfbc2a2e5816b4218ce470",
+      "bytes": 15986577
+    }
+  ]
+}
