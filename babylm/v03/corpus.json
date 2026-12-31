@@ -1,0 +1,25 @@
+{
+  "words": 11182052,
+  "documents": 26183,
+  "tokens": 22031461,
+  "sha256": "8442533633a89ca44532ae53cf569c5a0455a7f6bde8dad49c4b7d35de0dc8c8",
+  "base_sha256": "9225fdfea6c930811d16103e34af446068d7ed76e4a1f0ddf3828129bb992a15",
+  "added": {
+    "bxr": 165668,
+    "xal": 15493,
+    "T001": 1000891
+  },
+  "excluded": {
+    "bxr heldout-9": 41,
+    "xal heldout-9": 24,
+    "xal anchor": 1,
+    "T001 heldout-9": 76,
+    "T001 anchor": 6
+  },
+  "review": {
+    "bxr": 12,
+    "xal": 12,
+    "T001": 12
+  },
+  "tokenizer": "05f7876a99b6dbf260e95684e911b08cc84be795d25c831afbad5d35209acc9a"
+}
