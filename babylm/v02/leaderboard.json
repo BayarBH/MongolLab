@@ -150,7 +150,134 @@
       }
     }
   ],
-  "neural": [],
+  "neural": [
+    {
+      "size": "1M",
+      "steps": 252,
+      "params": 15004416,
+      "batch": 64,
+      "seed": 176,
+      "run": "full",
+      "source_sha256": "0c650296d1989746369b959086b14df9c45b949118fa8252f58e179ea6c3e34b",
+      "tokenizer": "05f7876a99b6dbf260e95684e911b08cc84be795d25c831afbad5d35209acc9a",
+      "epochs": 1,
+      "words": 1000000,
+      "predictions": 2061871,
+      "kind": "transformer",
+      "sha256": "b6b369eabf49a251b8f372ec526acb868a3e1a3f3ed00e445ec421227bc04c4f",
+      "seconds": 89.9,
+      "benchmark": "MongolBabyBench-0.2",
+      "fingerprint": "65a09567bac20dea8704304b150f88a7684493dbf7e82eecfcc35ce48cdd88d5",
+      "test": {
+        "tokens": 69042,
+        "documents": 78,
+        "loss": 6.536573176256755,
+        "ppl": 689.9182941171156
+      },
+      "bxr": {
+        "tokens": 128844,
+        "documents": 313,
+        "loss": 5.796254402887395,
+        "ppl": 329.06470491011595
+      },
+      "xal": {
+        "tokens": 33913,
+        "documents": 44,
+        "loss": 5.771685889366716,
+        "ppl": 321.0785795784023
+      },
+      "order": {
+        "pairs": 1000,
+        "wins": 628,
+        "ties": 0,
+        "accuracy": 0.628
+      }
+    },
+    {
+      "size": "5M",
+      "steps": 1195,
+      "params": 15004416,
+      "batch": 64,
+      "seed": 176,
+      "run": "full",
+      "source_sha256": "84d2866416d8f7a852c1651557fc8074f3f212805eee2068d32f5ad2cb2ef672",
+      "tokenizer": "05f7876a99b6dbf260e95684e911b08cc84be795d25c831afbad5d35209acc9a",
+      "epochs": 1,
+      "words": 5000000,
+      "predictions": 9787185,
+      "kind": "transformer",
+      "sha256": "292b56b6fc2d9ec3b5afe97eae75be48d4bda6c4b0dac97afc94015e39f6a02a",
+      "seconds": 431.76,
+      "benchmark": "MongolBabyBench-0.2",
+      "fingerprint": "65a09567bac20dea8704304b150f88a7684493dbf7e82eecfcc35ce48cdd88d5",
+      "test": {
+        "tokens": 69042,
+        "documents": 78,
+        "loss": 4.48423751976257,
+        "ppl": 88.60936216123032
+      },
+      "bxr": {
+        "tokens": 128844,
+        "documents": 313,
+        "loss": 4.558399823702402,
+        "ppl": 95.43065171977062
+      },
+      "xal": {
+        "tokens": 33913,
+        "documents": 44,
+        "loss": 4.887324584201644,
+        "ppl": 132.59834336560297
+      },
+      "order": {
+        "pairs": 1000,
+        "wins": 813,
+        "ties": 0,
+        "accuracy": 0.813
+      }
+    },
+    {
+      "size": "10M",
+      "steps": 2369,
+      "params": 15004416,
+      "batch": 64,
+      "seed": 176,
+      "run": "full",
+      "source_sha256": "9225fdfea6c930811d16103e34af446068d7ed76e4a1f0ddf3828129bb992a15",
+      "tokenizer": "05f7876a99b6dbf260e95684e911b08cc84be795d25c831afbad5d35209acc9a",
+      "epochs": 1,
+      "words": 10000000,
+      "predictions": 19405477,
+      "kind": "transformer",
+      "sha256": "c7495501d3a031ee271a8ec7fd16f94fbf0cad7fc5eb158bc0096d768fa22315",
+      "seconds": 851.69,
+      "benchmark": "MongolBabyBench-0.2",
+      "fingerprint": "65a09567bac20dea8704304b150f88a7684493dbf7e82eecfcc35ce48cdd88d5",
+      "test": {
+        "tokens": 69042,
+        "documents": 78,
+        "loss": 4.003578348752144,
+        "ppl": 54.79387122568332
+      },
+      "bxr": {
+        "tokens": 128844,
+        "documents": 313,
+        "loss": 4.270671345088137,
+        "ppl": 71.56966743914688
+      },
+      "xal": {
+        "tokens": 33913,
+        "documents": 44,
+        "loss": 4.75624173379857,
+        "ppl": 116.30798709231124
+      },
+      "order": {
+        "pairs": 1000,
+        "wins": 837,
+        "ties": 0,
+        "accuracy": 0.837
+      }
+    }
+  ],
   "expanded": {
     "bxr": {
       "original_docs": 2895,
@@ -180,5 +307,9 @@
       "sha256": "d96b6b8af5a16e328517e29ecabfa8b9ee2f398aef81825f74f6c05a5764bdd1",
       "license": "CC BY-SA 3.0"
     }
+  },
+  "training": {
+    "environment": "Google Colab",
+    "accelerator": "Tesla T4"
   }
 }
