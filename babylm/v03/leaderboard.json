@@ -327,6 +327,8 @@
         "ties": 0,
         "accuracy": 0.876
       },
+      "repo": "bayaar/MongolBabyLM-15M-v0.3",
+      "revision": "16250ad642289ead0a3d9cf9a40064e8e36be063",
       "weights_sha256": "120e79a70b9b340ded2168a9ea24bc35d46fa679e35b7b0b8bc75fbee2a877af"
     }
   ],

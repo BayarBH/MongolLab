@@ -1,0 +1,8 @@
+{
+  "model.safetensors": "120e79a70b9b340ded2168a9ea24bc35d46fa679e35b7b0b8bc75fbee2a877af",
+  "config.json": "208545bc763001f9a53b09fd3b961aa1bef2877be5a4823fe006c287e85922a6",
+  "generation_config.json": "021eab28f90e5fdcbf28961b91a3aa11beddfbd4971d04da7b6d5a1de2e8bdd3",
+  "tokenizer.json": "05f7876a99b6dbf260e95684e911b08cc84be795d25c831afbad5d35209acc9a",
+  "tokenizer_config.json": "f0668db9478388de362a3aebc31678f6c91e28f3f7015f9b230f45f2402b87c0",
+  "special_tokens_map.json": "57399349112652512ad1ba361b52995b1b24705724741d7228c4669a3a4fb3f5"
+}
